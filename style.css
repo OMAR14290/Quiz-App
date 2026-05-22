@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: lightgray;
+}
+.container{
+    background-color: white;
+    padding: 90px;
+    text-align: center;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}
+.startScreen h2{
+    font-size: 2rem;
+    color: orangered;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.startScreen p{
+    font-size: 1rem;
+    color: gray;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+.startScreen p:hover{
+    text-decoration: line-through;
+}
+.startScreen button{
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: orangered;
+    color: white;
+    font-size: 1rem;
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+.startScreen button:hover{
+    background-color: rgb(196, 61, 12);
+    cursor: pointer;
+}
+.quizScreen{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    display: none;
+}
+.quizScreen h2{
+    font-size: 2rem;
+    color: orangered;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.quizScreen p{
+    font-size: 1rem;
+    color: black;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-weight: bolder;
+}
+#answerContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+#answerContainer button{
+    margin: 5px;
+   padding: 10px 140px;
+   cursor: pointer;
+   background-color: rgb(208, 106, 68);
+   color: white;
+   font-weight: 900;
+   border: none;
+   border-radius: 5px;
+   transition: 0.2s ease-in;
+}
+#answerContainer button:hover{
+    background-color: rgb(185, 75, 35);
+}
+.resultScreen{
+    padding: 30px;
+    display: none;
+}
+.resultScreen h2{
+    font-size: 2rem;
+    color: orangered;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.resultScreen p{
+    color: black;
+    margin-bottom: 10px;
+    padding: 30px;
+    background-color: rgb(243, 176, 152);
+    border-radius: 20px;
+    border: 2px solid rgb(90, 43, 43);
+    color: white;
+    font-weight: bolder;
+    font-size: 1.2rem;
+}
+.resultScreen button{
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: orangered;
+    color: white;
+    font-size: 1rem;
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+.resultScreen button:hover{
+    background-color: rgb(196, 61, 12);
+    cursor: pointer;
+}
+
+.correct{
+    background-color: green;
+}
+.incorrect{
+    background-color: red;
+}
